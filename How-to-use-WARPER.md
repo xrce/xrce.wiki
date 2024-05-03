@@ -9,7 +9,7 @@
 
 ## Installation
 1. Download repository & unzip
-2. Buka warper folder
+2. Open warper folder
 3. Type ```pip install .```
 
 ## Usage
@@ -37,7 +37,7 @@ python -m warper show info
 ## Info
 | Command      | Description             |
 | ------------ | ----------------------- |
-| show info    | Show account basic info |
+| show info    | Show basic account info |
 | show chat    | Show chat list          |
 | show channel | Show channel list       |
 | show unread  | Show notifications      |
@@ -46,7 +46,7 @@ python -m warper show info
 
 **Example:**
 
-**Show account basic info**
+**Show basic account info**
 ```
 warpcast > show info
 ╒══════╤════════════╤═════════════════════════╤══════════╤═════════════╤═════════════╕
