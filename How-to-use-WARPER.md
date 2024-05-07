@@ -193,6 +193,7 @@ boskubabi delete success
 ```
 warpcast > config max-delay 2
 max-delay change success
+```
 
 ## Cast
 | Command     | Description           |
