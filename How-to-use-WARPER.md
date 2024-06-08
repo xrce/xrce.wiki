@@ -12,7 +12,32 @@
 2. Open warper folder
 3. Type ```pip install .```
 
-## Usage
+## Basic usage
+```
+python -m warper menu
+
+WARPER 0.1.6
+total account : 100
+
+[01] Edit cookie
+[02] Show account info
+[03] Show address info
+[04] Select account
+[05] Auto cast home / channel
+[06] Follow target user / chat / channel
+[07] Unfollow target user / chat / channel
+[08] Unfollow not following
+[09] Mass unfollow
+[10] Mass delete cast/like
+[11] Auto like + comment + recast + follow + mint from feed
+[12] Auto like + comment + recast + follow + mint from channel
+[13] Auto like + comment + recast + follow + mint from keyword
+[14] Auto like + comment + recast + follow + mint from URL
+
+warpcast >
+```
+
+## Advance usage
 ```
 python -m warper
 ```
@@ -65,8 +90,6 @@ selinux like success
 | ------------ | ----------------------- |
 | show config  | Show warper config      |
 | show info    | Show account basic info |
-| show chat    | Show chat list          |
-| show channel | Show channel list       |
 | show unread  | Show notifications      |
 | show cookie  | Show cookies            |
 | show address | Show connected address  |
@@ -85,6 +108,7 @@ warpcast > show config
 │ min-degen │ 5       │
 │ max-degen │ 20      │
 │ fast-mode │ false   │
+| processes | 100     |
 ╘═══════════╧═════════╛
 ```
 **Show account basic info**
@@ -98,28 +122,6 @@ warpcast > show info
 │    3 │ boskubabi  │ barbarkang909@gmail.com │   390750 │         250 │         198 │
 │    4 │ selinux    │ bibiraja28@gmail.com    │   390830 │         242 │         218 │
 ╘══════╧════════════╧═════════════════════════╧══════════╧═════════════╧═════════════╛
-```
-**Show chat list**
-```
-warpcast > show chat
-╒═══════════╤════════════════╤════════════════╤══════════════════════════════════════╕
-| Username  │ Chat           │   Participants │ ChatID                               │
-╞═══════════╪════════════════╪════════════════╪══════════════════════════════════════╡
-| boskubabi │ SGB × WARPCAST │            283 │ 6cc83d8326bf9841201c17e6188fce4bd2f0 │
-╘═══════════╧════════════════╧════════════════╧══════════════════════════════════════╛
-```
-**Show channel list**
-```
-warpcast > show channel
-╒═══════════════════╤══════════════════════╤═════════════╤═════════════════════════════╕
-│ Channel           │ Name                 │   Followers │ Usernames joined            │
-╞═══════════════════╪══════════════════════╪═════════════╪═════════════════════════════╡
-│ /base             │ Base                 │      636675 │ urfuturebf, mwah, boskubabi │
-│ /bounties         │ Bounties             │       16425 │ urfuturebf, mwah, boskubabi │
-│ /degen            │ Degen                │      224805 │ urfuturebf, mwah, boskubabi │
-│ /based-management │ Based Management     │        5612 │ mwah, boskubabi             │
-│ /solana-defi      │ solana-defi          │         982 │ mwah, boskubabi             │
-╘═══════════════════╧══════════════════════╧═════════════╧═════════════════════════════╛
 ```
 **Show notifications**
 ```
@@ -196,22 +198,23 @@ max-delay change success
 ```
 
 ## Cast
-| Command     | Description           |
-| ----------- | --------------------- |
-| cast        | Cast custom text      |
-| cast random | Cast random from list |
+| Command        | Description     |
+| -------------- | --------------- |
+| cast           | Cast to feed    |
+| cast {channel} | Cast to channel |
 
 **Example:**
 
-**Cast custom text**
+**Cast to feed**
 ```
 warpcast > cast
 warpcast/cast > LFG 🔥🔥🔥
 boskubabi cast success : 0xb5e2a0c8413cf1b08ee90eaee5ddafe653536914
 ```
-**Cast random from list**
+**Cast to channel**
 ```
-warpcast > cast random
+warpcast > cast /base
+warpcast/cast > LFG 🔥🔥🔥
 boskubabi cast success : 0xb5e2a0c8413cf1b08ee90eaee5ddafe653536914
 ```
 
